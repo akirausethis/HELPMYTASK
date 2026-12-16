@@ -1,0 +1,24 @@
+{
+  "name": "helpmytask",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=@helpmytask/web run dev",
+    "dev:worker": "npm --workspace=@helpmytask/worker run dev",
+    "build": "npm --workspace=@helpmytask/web run build",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm --workspace=@helpmytask/web run lint",
+    "test": "vitest run",
+    "db:generate": "npm --workspace=@helpmytask/db run generate",
+    "db:migrate": "npm --workspace=@helpmytask/db run migrate"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
